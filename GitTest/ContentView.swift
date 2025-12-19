@@ -14,6 +14,14 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            Text("This is a test 1")
+                .font(Font.largeTitle)
+                .foregroundColor(Color.blue)
+                .padding()
+            Text("This is a test 2")
+                .font(Font.largeTitle)
+                .foregroundColor(Color.green)
+                .padding()
         }
         .padding()
     }
