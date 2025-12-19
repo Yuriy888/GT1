@@ -10,10 +10,10 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
+            Image(systemName: "globe111")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("Hello, world!2222")
             Text("This is a test 1")
                 .font(Font.largeTitle)
                 .foregroundColor(Color.blue)
@@ -26,6 +26,11 @@ struct ContentView: View {
                 .font(Font.largeTitle)
                 .foregroundColor(.brown)
                 .background(.cyan)
+                .padding()
+            Text("This is a test 4 gt1")
+                .font(Font.largeTitle)
+                .foregroundColor(.brown)
+                .background(.red)
                 .padding()
         }
         .padding()
