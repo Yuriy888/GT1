@@ -27,6 +27,11 @@ struct ContentView: View {
                 .foregroundColor(.brown)
                 .background(.cyan)
                 .padding()
+            Text("This is a test 4 gt1")
+                .font(Font.largeTitle)
+                .foregroundColor(.brown)
+                .background(.red)
+                .padding()
         }
         .padding()
     }
